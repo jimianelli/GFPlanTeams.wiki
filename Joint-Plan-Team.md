@@ -3,7 +3,7 @@
 __time__ | __topic__ | __person(s)__ | __Notes__
 --- | --- | --- | ---
 0900 | Intros, agenda, Council act.          | Stram              
-Anders Nielsen | in person | Technical University of Denmark | TMB and glmmTMB developer
+0930 | New Assess Sched    | Thompson/Heifetz   | 
 Andrea Havron | in person | University of Auckland, NZ
 Arni Magnusson | in person | ICES Secretariat, Denmark | ADMB Foundation President
 Casper Berg | in person | Technical University of Denmark | TMB and glmmTMB developer
@@ -14,7 +14,7 @@ Helen Ogden | in person | University of Warwick, UK
 Johnoel Ancheta | in person | University of Hawaii | ADMB Core Developer
 Kasper Kristensen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Mollie Brooks | in person | Technical University of Denmark | ADMB Foundation Secretary
-0930 | New Assess Sched                      | Thompson/Heifetz      |          
+0930 |                    |     |          
 1000 | Climate/Ocngrphy                      | Zador     |               
 1030 | EBS Bottom Trawl                     | Lauth    |          
 1130 | NBS EBS RPA survey                   | Duffy-Anderson |          
