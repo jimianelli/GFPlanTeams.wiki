@@ -1,13 +1,17 @@
-#Joint team agenda
-1. 
-1. 
+# test
+## two
+# Joint team agenda
 
-|-----|-------------------------------------------|-----|
-|0900 |Intros, agenda, Council act.               | Stram      |
-|0930 |New Assess Sched                           |Thompson/Heifetz      |
-|1000 |Climate/Ocngrphy                           |Zador |
-|1030 | EBS Bottom Trawl                             Lauth |
-|1130 | NBS EBS RPA survey      | Duffy-Anderson |
+
+***
+
+|-----|-------------------------------------------|-----|     
+|0900 |Intros, agenda, Council act.               | Stram      |     
+|0930 |New Assess Sched                           |Thompson/Heifetz      |     
+|1000 |Climate/Ocngrphy                           |Zador |     
+|1030 | EBS Bottom Trawl                             Lauth |     
+|1130 | NBS EBS RPA survey      | Duffy-Anderson |     
+
 
 Lunch 
 |1300  Longline survey                             Lunsford 
