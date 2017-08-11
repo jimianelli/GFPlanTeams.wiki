@@ -1,8 +1,9 @@
 # Joint team agenda
 
-__time__ | __topic__ | __person(s)__ | __Notes__
+__time__ | __topic__ | __person(s)__ 
 --- | --- | --- | ---
 0900 | Intros, agenda, Council act.          | Stram              
+0930 | New Assess Sched                      | Thompson/Heifetz                
 Anders Nielsen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Andrea Havron | in person | University of Auckland, NZ
 Arni Magnusson | in person | ICES Secretariat, Denmark | ADMB Foundation President
@@ -14,9 +15,6 @@ Helen Ogden | in person | University of Warwick, UK
 Johnoel Ancheta | in person | University of Hawaii | ADMB Core Developer
 Kasper Kristensen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Mollie Brooks | in person | Technical University of Denmark | ADMB Foundation Secretary
-
- ---- | ---- | ---- |          
-0900 | Intros, agenda, Council act.          | Stram    |          
 0930 | New Assess Sched                      | Thompson/Heifetz      |          
 1000 | Climate/Ocngrphy                      | Zador     |               
 1030 | EBS Bottom Trawl                     | Lauth    |          
