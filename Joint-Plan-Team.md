@@ -14,13 +14,12 @@ Johnoel Ancheta | in person | University of Hawaii | ADMB Core Developer
 Kasper Kristensen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Mollie Brooks | in person | Technical University of Denmark | ADMB Foundation Secretary
 
-| ---- | ---- | ---- |          
-|0900 | Intros, agenda, Council act.          | Stram    |          
-|0930 | New Assess Sched                      | Thompson/Heifetz      |          
-|1000 | Climate/Ocngrphy                      | Zador     |               
-|1030 | EBS Bottom Trawl                     | Lauth    |          
-|1130 | NBS EBS RPA survey                   | Duffy-Anderson |          
-
+ ---- | ---- | ---- |          
+0900 | Intros, agenda, Council act.          | Stram    |          
+0930 | New Assess Sched                      | Thompson/Heifetz      |          
+1000 | Climate/Ocngrphy                      | Zador     |               
+1030 | EBS Bottom Trawl                     | Lauth    |          
+1130 | NBS EBS RPA survey                   | Duffy-Anderson |          
 
 Lunch 
 
