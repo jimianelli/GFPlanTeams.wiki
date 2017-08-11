@@ -1,3 +1,5 @@
+# Joint team agenda
+
 __Name__ | __Attendance__ | __Affiliation__ | __Notes__
 --- | --- | --- | ---
 Anders Nielsen | in person | Technical University of Denmark | TMB and glmmTMB developer
@@ -11,14 +13,11 @@ Helen Ogden | in person | University of Warwick, UK
 Johnoel Ancheta | in person | University of Hawaii | ADMB Core Developer
 Kasper Kristensen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Mollie Brooks | in person | Technical University of Denmark | ADMB Foundation Secretary
-# Joint team agenda
 
-
-
-|----|----|----|          
-|0900 |Intros, agenda, Council act.          | Stram    |          
-|0930 |New Assess Sched                      |Thompson/Heifetz      |          
-|1000 |Climate/Ocngrphy                      |Zador     |               
+| ---- | ---- | ---- |          
+|0900 | Intros, agenda, Council act.          | Stram    |          
+|0930 | New Assess Sched                      | Thompson/Heifetz      |          
+|1000 | Climate/Ocngrphy                      | Zador     |               
 |1030 | EBS Bottom Trawl                     | Lauth    |          
 |1130 | NBS EBS RPA survey                   | Duffy-Anderson |          
 
