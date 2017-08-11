@@ -9,7 +9,6 @@ __time__ | __topic__ | __person(s)__
 1130 | NBS EBS RPA survey                   | Duffy-Anderson |          
 Lunch |||
 1300 | Longline survey                       |      Lunsford 
-
 1330 | GOA Bottom trawl                       |    Palsson 
 1400 | GOA Acoustics              |   Jones, McCarthy 
 1530 | GOA RPA surveys            |         Yasumiishi  
