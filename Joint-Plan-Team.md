@@ -1,7 +1,8 @@
 # Joint team agenda
 
-__Name__ | __Attendance__ | __Affiliation__ | __Notes__
+__time__ | __topic__ | __person(s)__ | __Notes__
 --- | --- | --- | ---
+0900 | Intros, agenda, Council act.          | Stram              
 Anders Nielsen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Andrea Havron | in person | University of Auckland, NZ
 Arni Magnusson | in person | ICES Secretariat, Denmark | ADMB Foundation President
