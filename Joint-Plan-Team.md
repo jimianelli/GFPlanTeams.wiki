@@ -1,5 +1,6 @@
 #Joint team agenda
-
+1. 
+1. 
 
 |-----|-------------------------------------------|-----|
 |0900 |Intros, agenda, Council act.               | Stram      |
