@@ -1,9 +1,8 @@
 # Joint team agenda
 
-__time__ | __topic__ | __person(s)__ 
+__time__ | __topic__ | __person(s)__ | __Notes__
 --- | --- | --- | ---
 0900 | Intros, agenda, Council act.          | Stram              
-0930 | New Assess Sched                      | Thompson/Heifetz                
 Anders Nielsen | in person | Technical University of Denmark | TMB and glmmTMB developer
 Andrea Havron | in person | University of Auckland, NZ
 Arni Magnusson | in person | ICES Secretariat, Denmark | ADMB Foundation President
